@@ -1,0 +1,101 @@
+﻿nummer;categorie;type;vraag;A;B;C;D;juist;antwoord;toelichting
+1;Getallen;meerkeuze;Hoeveel minuten zitten in een week?;7200;8640;14400;10080;D;10080;7 × 24 × 60
+2;Getallen;meerkeuze;Hoeveel vakjes heeft een schaakbord?;56;64;81;72;B;64;8 × 8
+3;Getallen;meerkeuze;Hoeveel meter is een marathon?;42195;40000;45000;42500;A;42195;Officiële marathonafstand.
+4;Getallen;meerkeuze;Hoeveel toetsen heeft een standaard moderne piano?;88;90;76;96;A;88;52 witte en 36 zwarte.
+5;Getallen;meerkeuze;Hoeveel seconden zitten in een uur?;600;3600;6000;1800;B;3600;60 × 60
+6;Getallen;meerkeuze;Hoeveel kaarten heeft een standaard kaartspel zonder jokers?;52;54;56;48;A;52;Vier kleuren van dertien.
+7;Getallen;meerkeuze;Hoeveel graden heeft een volledige cirkel?;360;400;270;180;A;360;In de gebruikelijke gradenmaat.
+8;Getallen;meerkeuze;Hoeveel poten hebben zeven spinnen samen?;42;56;48;64;B;56;7 × 8
+9;Getallen;meerkeuze;Hoeveel milliliter zit in 2,5 liter?;2050;2500;250;25000;B;2500;1 liter = 1000 ml.
+10;Getallen;meerkeuze;Hoeveel dagen heeft een schrikkeljaar?;366;365;364;367;A;366;Februari heeft 29 dagen.
+11;Schatten en rekenen;meerkeuze;Hoeveel seconden zitten er in 3 minuten?;144;216;270;180;D;180;3 × 60 = 180.
+12;Schatten en rekenen;meerkeuze;Hoeveel minuten zitten er in 3 uren?;180;144;270;216;A;180;3 × 60 = 180.
+13;Schatten en rekenen;meerkeuze;Hoeveel uren zitten er in 3 dagen?;86;57;72;108;C;72;3 × 24 = 72.
+14;Schatten en rekenen;meerkeuze;Hoeveel dagen zitten er in 3 weken?;21;16;31;25;A;21;3 × 7 = 21.
+15;Schatten en rekenen;meerkeuze;Hoeveel centimeter zitten er in 3 meter?;300;240;450;360;A;300;3 × 100 = 300.
+16;Schatten en rekenen;meerkeuze;Hoeveel meter zitten er in 3 kilometer?;2400;3600;3000;4500;C;3000;3 × 1000 = 3000.
+17;Schatten en rekenen;meerkeuze;Hoeveel milliliter zitten er in 3 liter?;3000;2400;3600;4500;A;3000;3 × 1000 = 3000.
+18;Schatten en rekenen;meerkeuze;Hoeveel gram zitten er in 3 kilogram?;2400;4500;3000;3600;C;3000;3 × 1000 = 3000.
+19;Schatten en rekenen;meerkeuze;Hoeveel cent zitten er in 3 euro?;450;300;360;240;B;300;3 × 100 = 300.
+20;Schatten en rekenen;meerkeuze;Hoeveel seconden zitten er in 5 minuten?;240;300;450;360;B;300;5 × 60 = 300.
+21;Schatten en rekenen;meerkeuze;Hoeveel minuten zitten er in 5 uren?;300;360;450;240;A;300;5 × 60 = 300.
+22;Schatten en rekenen;meerkeuze;Hoeveel uren zitten er in 5 dagen?;180;96;120;144;C;120;5 × 24 = 120.
+23;Schatten en rekenen;meerkeuze;Hoeveel dagen zitten er in 5 weken?;42;28;35;52;C;35;5 × 7 = 35.
+24;Schatten en rekenen;meerkeuze;Hoeveel centimeter zitten er in 5 meter?;500;750;400;600;A;500;5 × 100 = 500.
+25;Schatten en rekenen;meerkeuze;Hoeveel meter zitten er in 5 kilometer?;4000;5000;7500;6000;B;5000;5 × 1000 = 5000.
+26;Schatten en rekenen;meerkeuze;Hoeveel milliliter zitten er in 5 liter?;5000;6000;7500;4000;A;5000;5 × 1000 = 5000.
+27;Schatten en rekenen;meerkeuze;Hoeveel gram zitten er in 5 kilogram?;5000;6000;4000;7500;A;5000;5 × 1000 = 5000.
+28;Schatten en rekenen;meerkeuze;Hoeveel cent zitten er in 5 euro?;600;750;400;500;D;500;5 × 100 = 500.
+29;Schatten en rekenen;meerkeuze;Hoeveel seconden zitten er in 8 minuten?;480;720;384;576;A;480;8 × 60 = 480.
+30;Schatten en rekenen;meerkeuze;Hoeveel minuten zitten er in 8 uren?;576;720;384;480;D;480;8 × 60 = 480.
+31;Schatten en rekenen;meerkeuze;Hoeveel uren zitten er in 8 dagen?;230;192;153;288;B;192;8 × 24 = 192.
+32;Schatten en rekenen;meerkeuze;Hoeveel dagen zitten er in 8 weken?;56;84;67;44;A;56;8 × 7 = 56.
+33;Schatten en rekenen;meerkeuze;Hoeveel centimeter zitten er in 8 meter?;800;640;960;1200;A;800;8 × 100 = 800.
+34;Schatten en rekenen;meerkeuze;Hoeveel meter zitten er in 8 kilometer?;9600;6400;12000;8000;D;8000;8 × 1000 = 8000.
+35;Schatten en rekenen;meerkeuze;Hoeveel milliliter zitten er in 8 liter?;8000;9600;12000;6400;A;8000;8 × 1000 = 8000.
+36;Schatten en rekenen;meerkeuze;Hoeveel gram zitten er in 8 kilogram?;6400;9600;8000;12000;C;8000;8 × 1000 = 8000.
+37;Schatten en rekenen;meerkeuze;Hoeveel cent zitten er in 8 euro?;1200;800;960;640;B;800;8 × 100 = 800.
+38;Schatten en rekenen;meerkeuze;Hoeveel seconden zitten er in 12 minuten?;576;720;1080;864;B;720;12 × 60 = 720.
+39;Schatten en rekenen;meerkeuze;Hoeveel minuten zitten er in 12 uren?;576;864;720;1080;C;720;12 × 60 = 720.
+40;Schatten en rekenen;meerkeuze;Hoeveel uren zitten er in 12 dagen?;345;432;230;288;D;288;12 × 24 = 288.
+41;Schatten en rekenen;meerkeuze;Hoeveel dagen zitten er in 12 weken?;84;100;126;67;A;84;12 × 7 = 84.
+42;Schatten en rekenen;meerkeuze;Hoeveel centimeter zitten er in 12 meter?;1200;1800;960;1440;A;1200;12 × 100 = 1200.
+43;Schatten en rekenen;meerkeuze;Hoeveel meter zitten er in 12 kilometer?;14400;9600;12000;18000;C;12000;12 × 1000 = 12000.
+44;Schatten en rekenen;meerkeuze;Hoeveel milliliter zitten er in 12 liter?;14400;12000;18000;9600;B;12000;12 × 1000 = 12000.
+45;Schatten en rekenen;meerkeuze;Hoeveel gram zitten er in 12 kilogram?;14400;18000;12000;9600;C;12000;12 × 1000 = 12000.
+46;Schatten en rekenen;meerkeuze;Hoeveel cent zitten er in 12 euro?;1200;1440;960;1800;A;1200;12 × 100 = 1200.
+47;Schatten en rekenen;meerkeuze;Hoeveel seconden zitten er in 15 minuten?;1350;1080;720;900;D;900;15 × 60 = 900.
+48;Schatten en rekenen;meerkeuze;Hoeveel minuten zitten er in 15 uren?;1080;720;900;1350;C;900;15 × 60 = 900.
+49;Schatten en rekenen;meerkeuze;Hoeveel uren zitten er in 15 dagen?;360;432;288;540;A;360;15 × 24 = 360.
+50;Schatten en rekenen;meerkeuze;Hoeveel dagen zitten er in 15 weken?;105;126;84;157;A;105;15 × 7 = 105.
+51;Schatten en rekenen;meerkeuze;Hoeveel centimeter zitten er in 15 meter?;2250;1500;1800;1200;B;1500;15 × 100 = 1500.
+52;Schatten en rekenen;meerkeuze;Hoeveel meter zitten er in 15 kilometer?;18000;12000;15000;22500;C;15000;15 × 1000 = 15000.
+53;Schatten en rekenen;meerkeuze;Hoeveel milliliter zitten er in 15 liter?;22500;18000;12000;15000;D;15000;15 × 1000 = 15000.
+54;Schatten en rekenen;meerkeuze;Hoeveel gram zitten er in 15 kilogram?;18000;15000;12000;22500;B;15000;15 × 1000 = 15000.
+55;Schatten en rekenen;meerkeuze;Hoeveel cent zitten er in 15 euro?;1200;1800;1500;2250;C;1500;15 × 100 = 1500.
+56;Schatten en rekenen;meerkeuze;Hoeveel seconden zitten er in 18 minuten?;1620;864;1080;1296;C;1080;18 × 60 = 1080.
+57;Schatten en rekenen;meerkeuze;Hoeveel minuten zitten er in 18 uren?;1620;864;1296;1080;D;1080;18 × 60 = 1080.
+58;Schatten en rekenen;meerkeuze;Hoeveel uren zitten er in 18 dagen?;345;648;518;432;D;432;18 × 24 = 432.
+59;Schatten en rekenen;meerkeuze;Hoeveel dagen zitten er in 18 weken?;100;126;151;189;B;126;18 × 7 = 126.
+60;Schatten en rekenen;meerkeuze;Hoeveel centimeter zitten er in 18 meter?;2700;2160;1440;1800;D;1800;18 × 100 = 1800.
+61;Schatten en rekenen;meerkeuze;Hoeveel meter zitten er in 18 kilometer?;18000;14400;27000;21600;A;18000;18 × 1000 = 18000.
+62;Schatten en rekenen;meerkeuze;Hoeveel milliliter zitten er in 18 liter?;27000;21600;14400;18000;D;18000;18 × 1000 = 18000.
+63;Schatten en rekenen;meerkeuze;Hoeveel gram zitten er in 18 kilogram?;18000;14400;27000;21600;A;18000;18 × 1000 = 18000.
+64;Schatten en rekenen;meerkeuze;Hoeveel cent zitten er in 18 euro?;1440;2700;2160;1800;D;1800;18 × 100 = 1800.
+65;Schatten en rekenen;meerkeuze;Hoeveel seconden zitten er in 25 minuten?;1500;2250;1800;1200;A;1500;25 × 60 = 1500.
+66;Schatten en rekenen;meerkeuze;Hoeveel minuten zitten er in 25 uren?;2250;1500;1800;1200;B;1500;25 × 60 = 1500.
+67;Schatten en rekenen;meerkeuze;Hoeveel uren zitten er in 25 dagen?;480;720;600;900;C;600;25 × 24 = 600.
+68;Schatten en rekenen;meerkeuze;Hoeveel dagen zitten er in 25 weken?;210;140;175;262;C;175;25 × 7 = 175.
+69;Schatten en rekenen;meerkeuze;Hoeveel centimeter zitten er in 25 meter?;3000;2000;3750;2500;D;2500;25 × 100 = 2500.
+70;Schatten en rekenen;meerkeuze;Hoeveel meter zitten er in 25 kilometer?;37500;30000;20000;25000;D;25000;25 × 1000 = 25000.
+71;Schatten en rekenen;meerkeuze;Hoeveel milliliter zitten er in 25 liter?;37500;25000;20000;30000;B;25000;25 × 1000 = 25000.
+72;Schatten en rekenen;meerkeuze;Hoeveel gram zitten er in 25 kilogram?;25000;37500;30000;20000;A;25000;25 × 1000 = 25000.
+73;Schatten en rekenen;meerkeuze;Hoeveel cent zitten er in 25 euro?;3750;3000;2500;2000;C;2500;25 × 100 = 2500.
+74;Schatten en rekenen;meerkeuze;Hoeveel seconden zitten er in 36 minuten?;3240;1728;2592;2160;D;2160;36 × 60 = 2160.
+75;Schatten en rekenen;meerkeuze;Hoeveel minuten zitten er in 36 uren?;2592;2160;3240;1728;B;2160;36 × 60 = 2160.
+76;Schatten en rekenen;meerkeuze;Hoeveel uren zitten er in 36 dagen?;864;1036;1296;691;A;864;36 × 24 = 864.
+77;Schatten en rekenen;meerkeuze;Hoeveel dagen zitten er in 36 weken?;302;252;201;378;B;252;36 × 7 = 252.
+78;Schatten en rekenen;meerkeuze;Hoeveel centimeter zitten er in 36 meter?;4320;3600;2880;5400;B;3600;36 × 100 = 3600.
+79;Schatten en rekenen;meerkeuze;Hoeveel meter zitten er in 36 kilometer?;54000;43200;28800;36000;D;36000;36 × 1000 = 36000.
+80;Schatten en rekenen;meerkeuze;Hoeveel milliliter zitten er in 36 liter?;36000;28800;54000;43200;A;36000;36 × 1000 = 36000.
+81;Schatten en rekenen;meerkeuze;Hoeveel gram zitten er in 36 kilogram?;36000;54000;28800;43200;A;36000;36 × 1000 = 36000.
+82;Schatten en rekenen;meerkeuze;Hoeveel cent zitten er in 36 euro?;3600;4320;5400;2880;A;3600;36 × 100 = 3600.
+83;Schatten en rekenen;meerkeuze;Hoeveel seconden zitten er in 48 minuten?;3456;2304;4320;2880;D;2880;48 × 60 = 2880.
+84;Schatten en rekenen;meerkeuze;Hoeveel minuten zitten er in 48 uren?;2880;2304;4320;3456;A;2880;48 × 60 = 2880.
+85;Schatten en rekenen;meerkeuze;Hoeveel uren zitten er in 48 dagen?;1728;921;1152;1382;C;1152;48 × 24 = 1152.
+86;Schatten en rekenen;meerkeuze;Hoeveel dagen zitten er in 48 weken?;268;504;336;403;C;336;48 × 7 = 336.
+87;Schatten en rekenen;meerkeuze;Hoeveel centimeter zitten er in 48 meter?;5760;4800;3840;7200;B;4800;48 × 100 = 4800.
+88;Schatten en rekenen;meerkeuze;Hoeveel meter zitten er in 48 kilometer?;38400;72000;48000;57600;C;48000;48 × 1000 = 48000.
+89;Schatten en rekenen;meerkeuze;Hoeveel milliliter zitten er in 48 liter?;38400;48000;72000;57600;B;48000;48 × 1000 = 48000.
+90;Schatten en rekenen;meerkeuze;Hoeveel gram zitten er in 48 kilogram?;38400;72000;57600;48000;D;48000;48 × 1000 = 48000.
+91;Schatten en rekenen;meerkeuze;Hoeveel cent zitten er in 48 euro?;7200;4800;3840;5760;B;4800;48 × 100 = 4800.
+92;Schatten en rekenen;meerkeuze;Hoeveel seconden zitten er in 75 minuten?;3600;4500;6750;5400;B;4500;75 × 60 = 4500.
+93;Schatten en rekenen;meerkeuze;Hoeveel minuten zitten er in 75 uren?;6750;5400;3600;4500;D;4500;75 × 60 = 4500.
+94;Schatten en rekenen;meerkeuze;Hoeveel uren zitten er in 75 dagen?;1440;2160;1800;2700;C;1800;75 × 24 = 1800.
+95;Schatten en rekenen;meerkeuze;Hoeveel dagen zitten er in 75 weken?;525;787;630;420;A;525;75 × 7 = 525.
+96;Schatten en rekenen;meerkeuze;Hoeveel centimeter zitten er in 75 meter?;11250;6000;7500;9000;C;7500;75 × 100 = 7500.
+97;Schatten en rekenen;meerkeuze;Hoeveel meter zitten er in 75 kilometer?;75000;90000;60000;112500;A;75000;75 × 1000 = 75000.
+98;Schatten en rekenen;meerkeuze;Hoeveel milliliter zitten er in 75 liter?;90000;112500;60000;75000;D;75000;75 × 1000 = 75000.
+99;Schatten en rekenen;meerkeuze;Hoeveel gram zitten er in 75 kilogram?;90000;112500;75000;60000;C;75000;75 × 1000 = 75000.
+100;Schatten en rekenen;meerkeuze;Hoeveel cent zitten er in 75 euro?;11250;6000;7500;9000;C;7500;75 × 100 = 7500.

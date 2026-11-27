@@ -1,0 +1,76 @@
+﻿nummer;categorie;type;vraag;A;B;C;D;juist;antwoord;toelichting
+1;Weetjes;meerkeuze;Een octopus heeft drie harten.;Waar;Verzonnen;;;A;Waar;Twee pompen bloed naar de kieuwen, één naar de rest van het lichaam.
+2;Weetjes;meerkeuze;De zon is een planeet.;Waar;Verzonnen;;;B;Verzonnen;De zon is een ster.
+3;Weetjes;meerkeuze;Een volwassen mens heeft doorgaans 206 botten.;Waar;Verzonnen;;;A;Waar;Dit is het gebruikelijke aantal.
+4;Weetjes;meerkeuze;Een pinguïn kan vliegen.;Verzonnen;Waar;;;A;Verzonnen;Pinguïns zijn niet-vliegende vogels.
+5;Weetjes;meerkeuze;Venus is heter aan het oppervlak dan Mercurius.;Verzonnen;Waar;;;B;Waar;De dikke atmosfeer houdt warmte vast.
+6;Weetjes;meerkeuze;Een spin heeft zes poten.;Verzonnen;Waar;;;A;Verzonnen;Spinnen hebben acht poten.
+7;Weetjes;meerkeuze;Geluid kan zich door een vacuüm voortplanten.;Waar;Verzonnen;;;B;Verzonnen;Geluid heeft een medium nodig.
+8;Weetjes;meerkeuze;Een blauwe vinvis is een zoogdier.;Verzonnen;Waar;;;B;Waar;Hij ademt lucht en zoogt zijn jongen.
+9;Weetjes;meerkeuze;Een dag op aarde duurt langer dan een jaar op aarde.;Verzonnen;Waar;;;A;Verzonnen;Een jaar omvat ongeveer 365 dagen.
+10;Weetjes;meerkeuze;Bamboe behoort tot de grassenfamilie.;Verzonnen;Waar;;;B;Waar;Bamboe is een grasachtige plant.
+11;Feiten en fabels;meerkeuze;Een spin heeft acht poten.;Verzonnen;Waar;;;B;Waar;Spinnen zijn spinachtigen met vier paar poten.
+12;Feiten en fabels;meerkeuze;Een walvis is een vis.;Verzonnen;Waar;;;A;Verzonnen;Walvissen zijn zoogdieren.
+13;Feiten en fabels;meerkeuze;Een vleermuis is een zoogdier.;Waar;Verzonnen;;;A;Waar;Vleermuizen zogen hun jongen.
+14;Feiten en fabels;meerkeuze;De maan geeft zelf zichtbaar licht af zoals de zon.;Verzonnen;Waar;;;A;Verzonnen;Maanlicht is hoofdzakelijk weerkaatst zonlicht.
+15;Feiten en fabels;meerkeuze;Een volwassen insect heeft zes poten.;Verzonnen;Waar;;;B;Waar;Insecten hebben drie paar poten.
+16;Feiten en fabels;meerkeuze;Een struisvogel kan achteruit vliegen.;Verzonnen;Waar;;;A;Verzonnen;Struisvogels kunnen niet vliegen.
+17;Feiten en fabels;meerkeuze;Een kameel bewaart vet in zijn bulten.;Verzonnen;Waar;;;B;Waar;De bulten bestaan vooral uit vetweefsel.
+18;Feiten en fabels;meerkeuze;Een dolfijn ademt met kieuwen.;Verzonnen;Waar;;;A;Verzonnen;Dolfijnen ademen met longen.
+19;Feiten en fabels;meerkeuze;Een tomaat is botanisch een vrucht.;Waar;Verzonnen;;;A;Waar;De vrucht ontstaat uit het vruchtbeginsel.
+20;Feiten en fabels;meerkeuze;Een aardappel is een wortel.;Verzonnen;Waar;;;A;Verzonnen;De eetbare aardappel is een stengelknol.
+21;Feiten en fabels;meerkeuze;De aarde draait om de zon.;Verzonnen;Waar;;;B;Waar;Een omloop duurt ongeveer een jaar.
+22;Feiten en fabels;meerkeuze;Mars heeft ringen zoals Saturnus.;Verzonnen;Waar;;;A;Verzonnen;Mars heeft geen planetenringen.
+23;Feiten en fabels;meerkeuze;Jupiter is groter dan de aarde.;Verzonnen;Waar;;;B;Waar;Jupiter is de grootste planeet van ons zonnestelsel.
+24;Feiten en fabels;meerkeuze;Mercurius heeft twee manen.;Verzonnen;Waar;;;A;Verzonnen;Mercurius heeft geen natuurlijke manen.
+25;Feiten en fabels;meerkeuze;Een regenboog kan een volledige cirkel vormen.;Verzonnen;Waar;;;B;Waar;Vanuit een vliegtuig kan de volledige cirkel zichtbaar zijn.
+26;Feiten en fabels;meerkeuze;Geluid reist door een perfect vacuüm.;Verzonnen;Waar;;;A;Verzonnen;Geluid heeft een medium nodig.
+27;Feiten en fabels;meerkeuze;IJs drijft doorgaans op vloeibaar water.;Waar;Verzonnen;;;A;Waar;IJs heeft een lagere dichtheid.
+28;Feiten en fabels;meerkeuze;Zuiver water kookt bij normale luchtdruk op 50 graden Celsius.;Verzonnen;Waar;;;A;Verzonnen;Het kookpunt is ongeveer 100 graden Celsius.
+29;Feiten en fabels;meerkeuze;Goud heeft het symbool Au.;Waar;Verzonnen;;;A;Waar;Au komt van aurum.
+30;Feiten en fabels;meerkeuze;Zilver heeft het symbool Si.;Waar;Verzonnen;;;B;Verzonnen;"Zilver is Ag; Si is silicium."
+31;Feiten en fabels;meerkeuze;Een driehoek heeft drie zijden.;Verzonnen;Waar;;;B;Waar;Dat volgt uit de definitie.
+32;Feiten en fabels;meerkeuze;Een zeshoek heeft acht zijden.;Verzonnen;Waar;;;A;Verzonnen;Een zeshoek heeft zes zijden.
+33;Feiten en fabels;meerkeuze;Een schrikkeljaar heeft 366 dagen.;Waar;Verzonnen;;;A;Waar;Februari heeft dan 29 dagen.
+34;Feiten en fabels;meerkeuze;April heeft 31 dagen.;Waar;Verzonnen;;;B;Verzonnen;April heeft 30 dagen.
+35;Feiten en fabels;meerkeuze;Een standaard dobbelsteen heeft tegenoverliggende zijden die samen zeven zijn.;Waar;Verzonnen;;;A;Waar;Dat is de gebruikelijke indeling.
+36;Feiten en fabels;meerkeuze;Een schaakpaard beweegt uitsluitend diagonaal.;Verzonnen;Waar;;;A;Verzonnen;Het beweegt in een L-vorm.
+37;Feiten en fabels;meerkeuze;Een cello heeft doorgaans vier snaren.;Verzonnen;Waar;;;B;Waar;De standaardstemming gebruikt vier snaren.
+38;Feiten en fabels;meerkeuze;Een trompet is een snaarinstrument.;Waar;Verzonnen;;;B;Verzonnen;Het is een koperblaasinstrument.
+39;Feiten en fabels;meerkeuze;Een piano heeft hamertjes.;Verzonnen;Waar;;;B;Waar;Die slaan tegen snaren.
+40;Feiten en fabels;meerkeuze;Een klarinet heeft doorgaans een dubbelriet.;Verzonnen;Waar;;;A;Verzonnen;Een klarinet heeft een enkelriet.
+41;Feiten en fabels;meerkeuze;Rome ligt in Italië.;Waar;Verzonnen;;;A;Waar;Rome is de hoofdstad.
+42;Feiten en fabels;meerkeuze;Oslo ligt in Zweden.;Verzonnen;Waar;;;A;Verzonnen;Oslo ligt in Noorwegen.
+43;Feiten en fabels;meerkeuze;De Donau stroomt door Wenen.;Waar;Verzonnen;;;A;Waar;Wenen ligt aan de Donau.
+44;Feiten en fabels;meerkeuze;De Eiffeltoren staat in Lyon.;Waar;Verzonnen;;;B;Verzonnen;Hij staat in Parijs.
+45;Feiten en fabels;meerkeuze;Portugal grenst aan Spanje.;Waar;Verzonnen;;;A;Waar;Spanje is de enige landbuur.
+46;Feiten en fabels;meerkeuze;IJsland ligt in de Middellandse Zee.;Verzonnen;Waar;;;A;Verzonnen;IJsland ligt in de Noord-Atlantische Oceaan.
+47;Feiten en fabels;meerkeuze;De euro werd in Nederland in 2002 als contant geld ingevoerd.;Waar;Verzonnen;;;A;Waar;Munten en biljetten kwamen toen in omloop.
+48;Feiten en fabels;meerkeuze;De gulden was verdeeld in 60 cent.;Verzonnen;Waar;;;A;Verzonnen;Een gulden was 100 cent.
+49;Feiten en fabels;meerkeuze;Een kilometer is duizend meter.;Waar;Verzonnen;;;A;Waar;Kilo betekent duizend.
+50;Feiten en fabels;meerkeuze;Een hectare is honderd vierkante meter.;Verzonnen;Waar;;;A;Verzonnen;Een hectare is 10.000 vierkante meter.
+51;Feiten en fabels;meerkeuze;Een blauwe vinvis is groter dan een olifant.;Waar;Verzonnen;;;A;Waar;De blauwe vinvis is het grootste levende dier.
+52;Feiten en fabels;meerkeuze;Een ijsbeer leeft van nature op Antarctica.;Waar;Verzonnen;;;B;Verzonnen;IJsberen leven in het Noordpoolgebied.
+53;Feiten en fabels;meerkeuze;Een koala is een buideldier.;Verzonnen;Waar;;;B;Waar;De jongen ontwikkelen zich in een buidel.
+54;Feiten en fabels;meerkeuze;Een krokodil is een amfibie.;Verzonnen;Waar;;;A;Verzonnen;Krokodillen zijn reptielen.
+55;Feiten en fabels;meerkeuze;Een flamingo krijgt zijn roze kleur mede door voedsel.;Verzonnen;Waar;;;B;Waar;Carotenoïden dragen bij aan de kleur.
+56;Feiten en fabels;meerkeuze;Een paddenstoel is een plant.;Verzonnen;Waar;;;A;Verzonnen;Paddenstoelen behoren tot de schimmels.
+57;Feiten en fabels;meerkeuze;Gist is een schimmel.;Waar;Verzonnen;;;A;Waar;Gisten zijn eencellige schimmels.
+58;Feiten en fabels;meerkeuze;Een eikel groeit aan een beuk.;Verzonnen;Waar;;;A;Verzonnen;Eikels groeien aan eiken.
+59;Feiten en fabels;meerkeuze;Een ananas groeit dicht bij de grond.;Verzonnen;Waar;;;B;Waar;De vrucht groeit op een kruidachtige plant.
+60;Feiten en fabels;meerkeuze;Een kokosnoot groeit onder de grond.;Verzonnen;Waar;;;A;Verzonnen;Kokosnoten groeien aan palmen.
+61;Feiten en fabels;meerkeuze;Een avocado bevat doorgaans één grote pit.;Waar;Verzonnen;;;A;Waar;De vrucht bevat één groot zaad.
+62;Feiten en fabels;meerkeuze;Een komkommer is botanisch een wortel.;Waar;Verzonnen;;;B;Verzonnen;Het is een vrucht.
+63;Feiten en fabels;meerkeuze;Een bij heeft twee paar vleugels.;Waar;Verzonnen;;;A;Waar;De voor- en achtervleugels zijn gekoppeld tijdens de vlucht.
+64;Feiten en fabels;meerkeuze;Een libel heeft maar één paar vleugels.;Waar;Verzonnen;;;B;Verzonnen;Libellen hebben twee paar vleugels.
+65;Feiten en fabels;meerkeuze;Een slak behoort tot de weekdieren.;Verzonnen;Waar;;;B;Waar;Slakken zijn buikpotigen.
+66;Feiten en fabels;meerkeuze;Een zeester is een vis.;Waar;Verzonnen;;;B;Verzonnen;Zeesterren zijn stekelhuidigen.
+67;Feiten en fabels;meerkeuze;Een schildpad heeft een benig schild.;Waar;Verzonnen;;;A;Waar;Het schild maakt deel uit van het skelet.
+68;Feiten en fabels;meerkeuze;Een kikker is een reptiel.;Verzonnen;Waar;;;A;Verzonnen;Kikkers zijn amfibieën.
+69;Feiten en fabels;meerkeuze;Een kompasnaald reageert op een magnetisch veld.;Waar;Verzonnen;;;A;Waar;De naald richt zich naar het lokale veld.
+70;Feiten en fabels;meerkeuze;Een thermometer meet luchtdruk.;Verzonnen;Waar;;;A;Verzonnen;Een thermometer meet temperatuur.
+71;Feiten en fabels;meerkeuze;Een prisma kan wit licht in kleuren splitsen.;Verzonnen;Waar;;;B;Waar;Verschillende golflengten breken verschillend.
+72;Feiten en fabels;meerkeuze;Een vergrootglas gebruikt een holle lens.;Verzonnen;Waar;;;A;Verzonnen;Een gewoon vergrootglas gebruikt een bolle lens.
+73;Feiten en fabels;meerkeuze;Een liter bevat duizend milliliter.;Verzonnen;Waar;;;B;Waar;Milli betekent een duizendste.
+74;Feiten en fabels;meerkeuze;Een etmaal telt 48 uur.;Waar;Verzonnen;;;B;Verzonnen;Een etmaal telt 24 uur.
+75;Feiten en fabels;meerkeuze;Een standaard marathon is langer dan 40 kilometer.;Waar;Verzonnen;;;A;Waar;De afstand is 42,195 kilometer.

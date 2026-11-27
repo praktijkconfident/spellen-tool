@@ -1,8 +1,8 @@
 'use client';
 
-import Link from 'next/link';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import type { SpelInfo } from '../spellen';
+import { LETTERS, type Letter, type Vraag } from '../vragen';
 
 // ════════════════════════════════════════════════════════════
 //  Eén spelonderdeel voor alle spellen.
@@ -10,84 +10,10 @@ import type { SpelInfo } from '../spellen';
 //  - type "open":      gesprekskaart zonder goed antwoord
 // ════════════════════════════════════════════════════════════
 
-const LETTERS = ['A', 'B', 'C', 'D'] as const;
 // Korte pauze na een nieuwe vraag, zodat een dubbelklik niet meteen een antwoord kiest.
 const KLIK_PAUZE_MS = 500;
-type Letter = (typeof LETTERS)[number];
 
-type Vraag = {
-  nummer: number;
-  categorie: string;
-  open: boolean;
-  vraag: string;
-  opties: Partial<Record<Letter, string>>;
-  juist: Letter | null;
-  antwoord: string;
-  toelichting: string;
-};
-
-type Fase = 'laden' | 'fout' | 'start' | 'spelen' | 'einde';
-
-// Eenvoudige CSV-parser: puntkomma als scheidingsteken, ondersteunt "aanhalingstekens".
-function parseCsv(tekst: string): string[][] {
-  const rijen: string[][] = [];
-  let rij: string[] = [];
-  let veld = '';
-  let inQuotes = false;
-  tekst = tekst.replace(/^﻿/, '');
-
-  for (let i = 0; i < tekst.length; i++) {
-    const c = tekst[i];
-    if (inQuotes) {
-      if (c === '"' && tekst[i + 1] === '"') { veld += '"'; i++; }
-      else if (c === '"') inQuotes = false;
-      else veld += c;
-    } else if (c === '"') inQuotes = true;
-    else if (c === ';') { rij.push(veld); veld = ''; }
-    else if (c === '\n' || c === '\r') {
-      if (c === '\r' && tekst[i + 1] === '\n') i++;
-      rij.push(veld); veld = '';
-      if (rij.some((v) => v.trim() !== '')) rijen.push(rij);
-      rij = [];
-    } else veld += c;
-  }
-  rij.push(veld);
-  if (rij.some((v) => v.trim() !== '')) rijen.push(rij);
-  return rijen;
-}
-
-function naarVragen(rijen: string[][]): Vraag[] {
-  const [kop, ...data] = rijen;
-  const idx = (naam: string) => kop.findIndex((k) => k.trim().toLowerCase() === naam);
-  const kol = {
-    nummer: idx('nummer'), categorie: idx('categorie'), type: idx('type'), vraag: idx('vraag'),
-    A: idx('a'), B: idx('b'), C: idx('c'), D: idx('d'),
-    juist: idx('juist'), antwoord: idx('antwoord'), toelichting: idx('toelichting'),
-  };
-  const get = (r: string[], i: number) => (i >= 0 ? (r[i] ?? '').trim() : '');
-
-  return data
-    .map((r): Vraag => {
-      const opties: Partial<Record<Letter, string>> = {};
-      for (const l of LETTERS) {
-        const tekst = get(r, kol[l]);
-        if (tekst) opties[l] = tekst;
-      }
-      const juist = get(r, kol.juist).toUpperCase() as Letter;
-      const heeftJuist = LETTERS.includes(juist) && !!opties[juist];
-      return {
-        nummer: Number(get(r, kol.nummer)),
-        categorie: get(r, kol.categorie),
-        open: get(r, kol.type).toLowerCase() === 'open' || !heeftJuist,
-        vraag: get(r, kol.vraag),
-        opties,
-        juist: heeftJuist ? juist : null,
-        antwoord: get(r, kol.antwoord),
-        toelichting: get(r, kol.toelichting),
-      };
-    })
-    .filter((v) => v.vraag);
-}
+type Fase = 'start' | 'spelen' | 'einde';
 
 function schud<T>(lijst: T[]): T[] {
   const a = [...lijst];
@@ -104,31 +30,15 @@ function splitsDilemma(vraag: string): [string, string] | null {
   return m ? [m[1], m[2]] : null;
 }
 
-export default function Spel({ spel, terugLink = true }: { spel: SpelInfo; terugLink?: boolean }) {
-  const [fase, setFase] = useState<Fase>('laden');
-  const [alleVragen, setAlleVragen] = useState<Vraag[]>([]);
+export default function Spel({ spel, vragen: alleVragen }: { spel: SpelInfo; vragen: Vraag[] }) {
+  const [fase, setFase] = useState<Fase>('start');
   const [categorie, setCategorie] = useState('Alle');
-  const [aantal, setAantal] = useState(spel.opVolgorde ? Number.MAX_SAFE_INTEGER : 10);
+  const [aantal, setAantal] = useState(spel.opVolgorde ? 20 : 10);
   const [ronde, setRonde] = useState<Vraag[]>([]);
   const [positie, setPositie] = useState(0);
   const [gekozen, setGekozen] = useState<Letter | null>(null);
   const [score, setScore] = useState(0);
   const klikbaarVanaf = useRef(0);
-
-  useEffect(() => {
-    fetch(encodeURI(spel.bestand))
-      .then((res) => {
-        if (!res.ok) throw new Error(String(res.status));
-        return res.text();
-      })
-      .then((tekst) => {
-        const vragen = naarVragen(parseCsv(tekst));
-        if (vragen.length === 0) throw new Error('geen vragen');
-        setAlleVragen(vragen);
-        setFase('start');
-      })
-      .catch(() => setFase('fout'));
-  }, [spel.bestand]);
 
   const categorieen = useMemo(
     () => ['Alle', ...Array.from(new Set(alleVragen.map((v) => v.categorie)))],
@@ -140,8 +50,18 @@ export default function Spel({ spel, terugLink = true }: { spel: SpelInfo; terug
   const aantalMetScore = ronde.filter((v) => !v.open).length;
 
   function startRonde() {
-    const lijst = spel.opVolgorde ? beschikbaar : schud(beschikbaar);
-    setRonde(lijst.slice(0, Math.min(aantal, beschikbaar.length)));
+    const max = Math.min(aantal, beschikbaar.length);
+    let lijst: Vraag[];
+    if (spel.opVolgorde) {
+      // Rondes in vaste volgorde, binnen elke ronde willekeurige vragen,
+      // en uit elke ronde evenveel vragen.
+      const rondes = Array.from(new Set(beschikbaar.map((v) => v.categorie)));
+      const perRonde = Math.max(1, Math.floor(max / rondes.length));
+      lijst = rondes.flatMap((r) => schud(beschikbaar.filter((v) => v.categorie === r)).slice(0, perRonde));
+    } else {
+      lijst = schud(beschikbaar).slice(0, max);
+    }
+    setRonde(lijst);
     setPositie(0);
     setGekozen(null);
     setScore(0);
@@ -171,20 +91,14 @@ export default function Spel({ spel, terugLink = true }: { spel: SpelInfo; terug
   return (
     <main style={s.pagina}>
       <div style={s.kaart}>
-        {terugLink && fase !== 'spelen' && (
-          <Link href="/spellentool" style={s.terug}>← Alle spellen</Link>
-        )}
-
-        {fase === 'laden' && <p style={s.zacht}>Vragen laden…</p>}
-
-        {fase === 'fout' && (
+        {alleVragen.length === 0 && (
           <>
             <h1 style={s.titel}>Oeps</h1>
-            <p>De vragen konden niet worden geladen. Controleer of het bestand <em>{spel.bestand.slice(1)}</em> in de map <em>public</em> staat.</p>
+            <p>Er zijn nog geen vragen voor dit spel.</p>
           </>
         )}
 
-        {fase === 'start' && (
+        {fase === 'start' && alleVragen.length > 0 && (
           <>
             <p style={s.label}>{spel.label}</p>
             <h1 style={s.titel}>{spel.titel}</h1>
@@ -352,10 +266,6 @@ const s: Record<string, React.CSSProperties> = {
   kaart: {
     width: '100%', maxWidth: 680, background: 'var(--color-wit)', borderRadius: 20,
     padding: 'clamp(1.25rem, 4vw, 2.5rem)', boxShadow: '0 10px 30px rgba(42, 58, 60, 0.08)',
-  },
-  terug: {
-    display: 'inline-block', marginBottom: '1rem', fontSize: '0.9rem',
-    color: 'var(--color-primair)', textDecoration: 'none', fontWeight: 600,
   },
   label: {
     fontSize: '0.8rem', fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase',
