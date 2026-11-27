@@ -9,3 +9,4 @@ out/
 # Schermafbeeldingen en losse afbeeldingen horen niet in de repo
 Schermafbeelding*.png
 /*.png
+*.tsbuildinfo
