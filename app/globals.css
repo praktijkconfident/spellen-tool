@@ -5,12 +5,13 @@
    ══════════════════════════════════════════════════════════════ */
 
 :root {
-  --color-primair:      #3b5633;   /* ← jouw hoofdkleur     */
-  --color-achtergrond:  #fcebdc;   /* ← achtergrondkleur    */
-  --color-tekst:        #2a3a3c;   /* ← tekstkleur          */
-  --color-accent-1:     #9e3816;   /* ← accentkleur 1       */
-  --color-accent-2:     #d56119;   /* ← accentkleur 2       */
-  --color-accent-3:     #758d69;   /* ← accentkleur 3       */
+  --color-groen:        #5c8a72;   /* ← jouw hoofdkleur     */
+  --color-achtergrond:  #e8f0eb;   /* ← achtergrondkleur    */
+  --color-tekst:        #2a2a2a;   /* ← tekstkleur          */
+  --color-accent-1:     #e8d5a3;   /* ← accentkleur 1 (zand) */
+  --color-primair:      var(--color-groen);
+  --color-accent-2:     var(--color-groen);
+  --color-accent-3:     var(--color-groen);
   --color-wit:          #ffffff;
 }
 

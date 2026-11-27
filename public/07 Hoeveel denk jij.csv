@@ -1,0 +1,11 @@
+﻿nummer;categorie;type;vraag;A;B;C;D;juist;antwoord;toelichting
+1;Getallen;meerkeuze;Hoeveel minuten zitten in een week?;7200;8640;14400;10080;D;10080;7 × 24 × 60
+2;Getallen;meerkeuze;Hoeveel vakjes heeft een schaakbord?;56;64;81;72;B;64;8 × 8
+3;Getallen;meerkeuze;Hoeveel meter is een marathon?;42195;40000;45000;42500;A;42195;Officiële marathonafstand.
+4;Getallen;meerkeuze;Hoeveel toetsen heeft een standaard moderne piano?;88;90;76;96;A;88;52 witte en 36 zwarte.
+5;Getallen;meerkeuze;Hoeveel seconden zitten in een uur?;600;3600;6000;1800;B;3600;60 × 60
+6;Getallen;meerkeuze;Hoeveel kaarten heeft een standaard kaartspel zonder jokers?;52;54;56;48;A;52;Vier kleuren van dertien.
+7;Getallen;meerkeuze;Hoeveel graden heeft een volledige cirkel?;360;400;270;180;A;360;In de gebruikelijke gradenmaat.
+8;Getallen;meerkeuze;Hoeveel poten hebben zeven spinnen samen?;42;56;48;64;B;56;7 × 8
+9;Getallen;meerkeuze;Hoeveel milliliter zit in 2,5 liter?;2050;2500;250;25000;B;2500;1 liter = 1000 ml.
+10;Getallen;meerkeuze;Hoeveel dagen heeft een schrikkeljaar?;366;365;364;367;A;366;Februari heeft 29 dagen.
